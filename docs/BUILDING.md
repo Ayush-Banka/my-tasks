@@ -26,6 +26,9 @@ scripts/phone-check.sh                 # with a phone connected by USB: install,
 
 Screenshots of the real screens are written to `screens/build/screenshots`.
 
+GitHub runs the `ONLINE=1` check by itself after every push to `main` and keeps the reports and screenshots with each run
+on the [Actions page](https://github.com/Ayush-Banka/my-tasks/actions).
+
 ## Signing
 
 Android installs an update only if it is signed with the same key as the installed app. The key is in
