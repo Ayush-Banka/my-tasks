@@ -12,10 +12,14 @@
 
 ## A look inside
 
-| Today | Overview | Projects | Reminders |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/pictures/today.png" width="200" alt="The day as one line of time, from overdue to done"> | <img src="docs/pictures/overview.png" width="200" alt="Every task, with counts that filter the list"> | <img src="docs/pictures/projects.png" width="200" alt="A tile for each project"> | <img src="docs/pictures/reminder.png" width="200" alt="Choosing when to be reminded"> |
-| Your day on one line | Every task in one place | Tiles that fill as you finish | A notification or an alarm |
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top"><b>Today</b><br><br><img src="docs/pictures/today.png" alt="The day as one line of time, from overdue to done"><br>Your day on one line</td>
+    <td width="25%" align="center" valign="top"><b>Overview</b><br><br><img src="docs/pictures/overview.png" alt="Every task, with counts that filter the list"><br>Every task in one place</td>
+    <td width="25%" align="center" valign="top"><b>Projects</b><br><br><img src="docs/pictures/projects.png" alt="A tile for each project"><br>Tiles that fill as you finish</td>
+    <td width="25%" align="center" valign="top"><b>Reminders</b><br><br><img src="docs/pictures/reminder.png" alt="Choosing when to be reminded"><br>A notification or an alarm</td>
+  </tr>
+</table>
 
 ## What it does
 
@@ -29,9 +33,14 @@
 
 ## Two styles, light and dark
 
-| Normal | Normal, dark | Glass | Glass, dark |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/pictures/today.png" width="200" alt="Normal style, light"> | <img src="docs/pictures/normal-dark.png" width="200" alt="Normal style, dark"> | <img src="docs/pictures/glass-light.png" width="200" alt="Glass style, light"> | <img src="docs/pictures/glass-dark.png" width="200" alt="Glass style, dark"> |
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top"><b>Normal</b><br><br><img src="docs/pictures/today.png" alt="Normal style, light"></td>
+    <td width="25%" align="center" valign="top"><b>Normal, dark</b><br><br><img src="docs/pictures/normal-dark.png" alt="Normal style, dark"></td>
+    <td width="25%" align="center" valign="top"><b>Glass</b><br><br><img src="docs/pictures/glass-light.png" alt="Glass style, light"></td>
+    <td width="25%" align="center" valign="top"><b>Glass, dark</b><br><br><img src="docs/pictures/glass-dark.png" alt="Glass style, dark"></td>
+  </tr>
+</table>
 
 ## Install
 
