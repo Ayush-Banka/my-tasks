@@ -1,0 +1,14 @@
+.DS_Store
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+signing.properties
+.env*
+# The files of each release are on the releases page.
+/release/

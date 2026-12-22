@@ -1,0 +1,8 @@
+<resources>
+    <color name="window">#10131F</color>
+    <color name="brand">#A3B3FF</color>
+    <color name="widget_ink">#F2F4FC</color>
+    <color name="widget_soft">#B4BCDA</color>
+    <color name="widget_blue">#A3B3FF</color>
+    <color name="widget_red">#FFA596</color>
+</resources>

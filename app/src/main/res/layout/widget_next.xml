@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The home screen draws this, not a page of this app, so there is no window behind it that is painted twice. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_glass"
+    tools:ignore="Overdraw"
+    android:orientation="vertical" android:padding="16dp">
+    <TextView
+        android:id="@+id/time"
+        android:layout_width="match_parent" android:layout_height="24dp" android:drawableStart="@drawable/widget_bead" android:drawablePadding="9dp"
+        android:gravity="center_vertical" android:text="@string/widget_sample_time1" android:textColor="@color/widget_blue" android:textSize="14sp"
+        android:textFontWeight="600" android:includeFontPadding="false" android:maxLines="1"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="14sp" android:autoSizeStepGranularity="0.5sp" />
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="9dp" android:layout_weight="1" android:text="@string/widget_sample_one"
+        android:textColor="@color/widget_ink" android:textSize="17sp" android:textFontWeight="600" android:includeFontPadding="false" android:maxLines="3" android:ellipsize="end" />
+    <TextView
+            android:id="@+id/count"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/widget_sample_next" android:textColor="@color/widget_soft" android:textSize="13sp" android:textFontWeight="500"
+            android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+</LinearLayout>

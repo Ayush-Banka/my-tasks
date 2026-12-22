@@ -1,0 +1,36 @@
+# Compose is held at 1.11 on purpose: 1.12 and later need the Android 37 SDK.
+[versions]
+agp = "9.3.1"
+kotlin = "2.4.21"
+coroutines = "1.11.0"
+compose = "1.11.4"
+material3 = "1.4.0"
+activity = "1.13.1"
+sqlite = "2.7.1"
+junit = "4.13.2"
+composeDesktop = "1.11.1"
+material3Desktop = "1.9.0"
+
+[libraries]
+coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "coroutines" }
+coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+sqlite = { module = "androidx.sqlite:sqlite", version.ref = "sqlite" }
+sqlite-bundled = { module = "androidx.sqlite:sqlite-bundled", version.ref = "sqlite" }
+compose-ui = { module = "androidx.compose.ui:ui", version.ref = "compose" }
+compose-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "compose" }
+compose-material3 = { module = "androidx.compose.material3:material3", version.ref = "material3" }
+activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }
+junit = { module = "junit:junit", version.ref = "junit" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
+desktop-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "composeDesktop" }
+desktop-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "composeDesktop" }
+desktop-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "material3Desktop" }
+desktop-ui-test = { module = "org.jetbrains.compose.ui:ui-test-junit4", version.ref = "composeDesktop" }
+skiko-macos = { module = "org.jetbrains.skiko:skiko-awt-runtime-macos-arm64", version = "0.144.6" }
+skiko-linux = { module = "org.jetbrains.skiko:skiko-awt-runtime-linux-x64", version = "0.144.6" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

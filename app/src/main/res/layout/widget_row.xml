@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/row"
+    android:layout_width="match_parent" android:layout_height="40dp" android:gravity="center_vertical" android:orientation="horizontal">
+    <TextView android:id="@+id/time"
+        android:layout_width="60dp" android:layout_height="20dp" android:gravity="center_vertical" android:text="@string/widget_sample_time1"
+        android:textColor="@color/widget_soft" android:textSize="13sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1"
+        android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="0.5sp" />
+    <FrameLayout android:id="@+id/tick"
+        android:layout_width="40dp" android:layout_height="match_parent">
+        <ImageView android:id="@+id/line"
+            android:layout_width="2dp" android:layout_height="match_parent" android:layout_gravity="center" android:background="@drawable/widget_line" android:importantForAccessibility="no" />
+        <ImageView android:id="@+id/bead"
+            android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:src="@drawable/widget_bead" android:importantForAccessibility="no" />
+    </FrameLayout>
+    <TextView android:id="@+id/title"
+        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="2dp" android:text="@string/widget_sample_one"
+        android:textColor="@color/widget_ink" android:textSize="15sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+</LinearLayout>

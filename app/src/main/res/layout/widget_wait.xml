@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The home screen draws this, not a page of this app, so there is no window behind it that is painted twice. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_glass"
+    tools:ignore="Overdraw"
+    android:orientation="vertical" android:gravity="center" android:padding="16dp">
+    <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/app_name" android:textColor="@color/widget_soft" android:textSize="15sp" android:textFontWeight="500"
+            android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:paddingEnd="4dp" android:paddingStart="0dp">
+    <ImageView
+        android:id="@+id/piece"
+        android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_piece_left" android:importantForAccessibility="no" />
+</FrameLayout>

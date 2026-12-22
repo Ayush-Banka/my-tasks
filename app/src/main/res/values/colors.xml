@@ -1,0 +1,9 @@
+<resources>
+    <!-- The same values as Skin.kt. Widgets, notifications and the moment before the first page cannot use that file. -->
+    <color name="window">#FFFFFF</color>
+    <color name="brand">#2B3FD0</color>
+    <color name="widget_ink">#131A33</color>
+    <color name="widget_soft">#4A5473</color>
+    <color name="widget_blue">#2B3FD0</color>
+    <color name="widget_red">#B92B17</color>
+</resources>

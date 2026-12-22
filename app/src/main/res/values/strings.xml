@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">My Tasks</string>
+
+    <string name="widget_next_name">Next task</string>
+    <string name="widget_next_about">The task that comes next</string>
+    <string name="widget_left_name">Left today</string>
+    <string name="widget_left_about">How many tasks are left today</string>
+    <string name="widget_wide_name">Next two tasks</string>
+    <string name="widget_wide_about">What comes next. Tick tasks off from here</string>
+    <string name="widget_day_name">Whole day</string>
+    <string name="widget_day_about">Everything on today. Tick tasks off from here</string>
+    <string name="widget_add">Add a task</string>
+
+    <!-- Only seen in the phone\'s list of widgets, before one is placed. -->
+    <string name="widget_sample_date">Tuesday, 10 March</string>
+    <string name="widget_sample_count">4 to do, 1 is late</string>
+    <string name="widget_sample_next">Next of 4 tasks</string>
+    <string name="widget_sample_number">4</string>
+    <string name="widget_sample_left">to do today</string>
+    <string name="widget_sample_are_late">1 is late</string>
+    <string name="widget_sample_late">Renew the car insurance</string>
+    <string name="widget_sample_time0">7 Mar</string>
+    <string name="widget_sample_finished">Done</string>
+    <string name="widget_sample_time1">11:00</string>
+    <string name="widget_sample_one">Call the dentist</string>
+    <string name="widget_sample_time2">15:30</string>
+    <string name="widget_sample_two">Review homepage copy</string>
+    <string name="widget_sample_any">Any time</string>
+    <string name="widget_sample_three">Order groceries</string>
+    <string name="widget_sample_done">Pay the electricity bill</string>
+</resources>

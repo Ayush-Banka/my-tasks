@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The home screen draws this, not a page of this app, so there is no window behind it that is painted twice. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/widget_glass"
+    tools:ignore="Overdraw"
+    android:orientation="vertical" android:paddingStart="16dp" android:paddingTop="10dp" android:paddingEnd="12dp" android:paddingBottom="10dp">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView
+            android:id="@+id/date"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/widget_sample_date" android:textColor="@color/widget_ink" android:textSize="17sp" android:textFontWeight="600"
+            android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+            <TextView
+            android:id="@+id/count"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/widget_sample_count" android:textColor="@color/widget_soft" android:textSize="13sp" android:textFontWeight="500"
+            android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" android:layout_marginTop="2dp" />
+        </LinearLayout>
+        <ImageButton
+            android:id="@+id/add"
+            android:layout_width="48dp" android:layout_height="48dp" android:background="@null" android:contentDescription="@string/widget_add" android:scaleType="center" android:src="@drawable/widget_add" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/rows"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="40dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView
+                android:layout_width="60dp" android:layout_height="20dp" android:gravity="center_vertical" android:text="@string/widget_sample_time0"
+                android:textColor="@color/widget_red" android:textSize="13sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1"
+                android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="0.5sp" />
+            <FrameLayout
+                android:layout_width="40dp" android:layout_height="match_parent">
+                <ImageView
+                    android:layout_width="2dp" android:layout_height="match_parent" android:layout_gravity="center" android:background="@drawable/widget_line" android:importantForAccessibility="no" />
+                <ImageView
+                    android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:src="@drawable/widget_bead_late" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <TextView
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="2dp" android:text="@string/widget_sample_late"
+                android:textColor="@color/widget_ink" android:textSize="15sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="40dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView
+                android:layout_width="60dp" android:layout_height="20dp" android:gravity="center_vertical" android:text="@string/widget_sample_time1"
+                android:textColor="@color/widget_soft" android:textSize="13sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1"
+                android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="0.5sp" />
+            <FrameLayout
+                android:layout_width="40dp" android:layout_height="match_parent">
+                <ImageView
+                    android:layout_width="2dp" android:layout_height="match_parent" android:layout_gravity="center" android:background="@drawable/widget_line" android:importantForAccessibility="no" />
+                <ImageView
+                    android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:src="@drawable/widget_bead" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <TextView
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="2dp" android:text="@string/widget_sample_one"
+                android:textColor="@color/widget_ink" android:textSize="15sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="40dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView
+                android:layout_width="60dp" android:layout_height="20dp" android:gravity="center_vertical" android:text="@string/widget_sample_time2"
+                android:textColor="@color/widget_soft" android:textSize="13sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1"
+                android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="0.5sp" />
+            <FrameLayout
+                android:layout_width="40dp" android:layout_height="match_parent">
+                <ImageView
+                    android:layout_width="2dp" android:layout_height="match_parent" android:layout_gravity="center" android:background="@drawable/widget_line" android:importantForAccessibility="no" />
+                <ImageView
+                    android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:src="@drawable/widget_bead" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <TextView
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="2dp" android:text="@string/widget_sample_two"
+                android:textColor="@color/widget_ink" android:textSize="15sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="40dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView
+                android:layout_width="60dp" android:layout_height="20dp" android:gravity="center_vertical" android:text="@string/widget_sample_any"
+                android:textColor="@color/widget_soft" android:textSize="13sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1"
+                android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="0.5sp" />
+            <FrameLayout
+                android:layout_width="40dp" android:layout_height="match_parent">
+                <ImageView
+                    android:layout_width="2dp" android:layout_height="match_parent" android:layout_gravity="center" android:background="@drawable/widget_line" android:importantForAccessibility="no" />
+                <ImageView
+                    android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:src="@drawable/widget_bead" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <TextView
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="2dp" android:text="@string/widget_sample_three"
+                android:textColor="@color/widget_ink" android:textSize="15sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="40dp" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView
+                android:layout_width="60dp" android:layout_height="20dp" android:gravity="center_vertical" android:text="@string/widget_sample_finished"
+                android:textColor="@color/widget_soft" android:textSize="13sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1"
+                android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="0.5sp" />
+            <FrameLayout
+                android:layout_width="40dp" android:layout_height="match_parent">
+                <ImageView
+                    android:layout_width="2dp" android:layout_height="match_parent" android:layout_gravity="center" android:background="@drawable/widget_line" android:importantForAccessibility="no" />
+                <ImageView
+                    android:layout_width="22dp" android:layout_height="22dp" android:layout_gravity="center" android:src="@drawable/widget_bead_done" android:importantForAccessibility="no" />
+            </FrameLayout>
+            <TextView
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="2dp" android:text="@string/widget_sample_done"
+                android:textColor="@color/widget_soft" android:textSize="15sp" android:textFontWeight="500" android:includeFontPadding="false" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

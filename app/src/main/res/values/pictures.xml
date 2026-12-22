@@ -1,0 +1,12 @@
+<resources>
+    <!-- Each picture by the mode the phone is in. The ones ending in _light and _dark are for a mode chosen in the app. -->
+    <item type="drawable" name="widget_glass">@drawable/widget_glass_light</item>
+    <item type="drawable" name="widget_plain">@drawable/widget_plain_light</item>
+    <item type="drawable" name="widget_line">@drawable/widget_line_light</item>
+    <item type="drawable" name="widget_bead">@drawable/widget_bead_light</item>
+    <item type="drawable" name="widget_bead_late">@drawable/widget_bead_late_light</item>
+    <item type="drawable" name="widget_bead_done">@drawable/widget_bead_done_light</item>
+    <item type="drawable" name="widget_add">@drawable/widget_add_light</item>
+    <item type="drawable" name="widget_piece_done">@drawable/widget_piece_done_light</item>
+    <item type="drawable" name="widget_piece_left">@drawable/widget_piece_left_light</item>
+</resources>

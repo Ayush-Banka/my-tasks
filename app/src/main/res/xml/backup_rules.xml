@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and earlier: back up only when the backup is encrypted on the phone first. -->
+<full-backup-content>
+    <include domain="database" path="." requireFlags="clientSideEncryption" />
+</full-backup-content>

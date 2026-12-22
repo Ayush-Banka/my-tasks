@@ -1,0 +1,11 @@
+<resources>
+    <item type="drawable" name="widget_glass">@drawable/widget_glass_dark</item>
+    <item type="drawable" name="widget_plain">@drawable/widget_plain_dark</item>
+    <item type="drawable" name="widget_line">@drawable/widget_line_dark</item>
+    <item type="drawable" name="widget_bead">@drawable/widget_bead_dark</item>
+    <item type="drawable" name="widget_bead_late">@drawable/widget_bead_late_dark</item>
+    <item type="drawable" name="widget_bead_done">@drawable/widget_bead_done_dark</item>
+    <item type="drawable" name="widget_add">@drawable/widget_add_dark</item>
+    <item type="drawable" name="widget_piece_done">@drawable/widget_piece_done_dark</item>
+    <item type="drawable" name="widget_piece_left">@drawable/widget_piece_left_dark</item>
+</resources>
